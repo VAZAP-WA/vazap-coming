@@ -1,69 +1,166 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VAZAP</title>
+    <title>Em breve • VAZAP</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --text: #020817;
+            --background: #fbfbfe;
+            --primary: #0066ff;
+            --secondary: #e9ebf0;
+            --accent: #0a43c9;
+            --muted: #6b7280;
+            --radius: 6px;
+        }
 
         body {
-            margin: 0;
-            height: 100vh;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: var(--background);
+            color: var(--text);
+            min-height: 100vh;
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            font-family: 'Montserrat', sans-serif;
-            background: linear-gradient(135deg, #6a11cb, #2575fc);
-            color: #fff;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 480px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
             text-align: center;
-            overflow: hidden;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--secondary);
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            padding: 5px 14px;
+            border-radius: 20px;
+        }
+
+        .badge-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--primary);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.5;
+                transform: scale(0.8);
+            }
         }
 
         h1 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            animation: fadeIn 2s ease-in-out;
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            color: var(--text);
+        }
+
+        h1 span {
+            color: var(--primary);
         }
 
         p {
-            font-size: 1.5rem;
-            color: rgba(255,255,255,0.8);
-            animation: fadeIn 3s ease-in-out;
+            font-size: 14px;
+            color: var(--muted);
+            line-height: 1.7;
+            max-width: 360px;
         }
 
-        .circle {
-            position: absolute;
-            border-radius: 50%;
-            background: rgba(255,255,255,0.05);
-            animation: float 8s linear infinite;
-        }
-
-        .circle:nth-child(1) { width: 100px; height: 100px; top: 10%; left: 20%; animation-duration: 10s; }
-        .circle:nth-child(2) { width: 150px; height: 150px; top: 70%; left: 10%; animation-duration: 15s; }
-        .circle:nth-child(3) { width: 80px; height: 80px; top: 40%; left: 80%; animation-duration: 12s; }
-        .circle:nth-child(4) { width: 200px; height: 200px; top: 80%; left: 70%; animation-duration: 18s; }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(-20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        @keyframes float {
-            0% { transform: translateY(0) translateX(0); }
-            50% { transform: translateY(-20px) translateX(20px); }
-            100% { transform: translateY(0) translateX(0); }
+        footer {
+            position: fixed;
+            bottom: 1.5rem;
+            font-size: 12px;
+            color: var(--muted);
         }
     </style>
 </head>
+
 <body>
-    <div class="circle"></div>
-    <div class="circle"></div>
-    <div class="circle"></div>
-    <div class="circle"></div>
-    <div>
-        <h1>VAZAP</h1>
-        <p>Desenvolvimento em progresso</p>
-    </div>
+    <main class="container">
+
+        <div class="logo">
+            <svg viewBox="0 0 227.72453 53.188254" height="55" style="width:auto">
+                <g transform="matrix(0.18693319,0,0,0.18693319,-4.8644087,-3.559164)">
+                    <path fill="#0066ff" d="M 188.27332,110.42496 H 100.83236 L 144.55284,34.698856 Z"
+                        transform="matrix(0.88029869,0,0,1.1832688,15.603929,-10.943226)" />
+                    <path fill="#0066ff" d="m 99.812819,130.47627 -36.028956,84.6053 104.626097,-84.6755 z" />
+                    <path fill="#0066ff" d="m 185.67278,130.23744 36.20812,84.68451 H 81.350377 Z" />
+                    <path fill="#0066ff"
+                        d="M 59.287943,225.48807 H 226.46835 l 33.23414,78.08252 -116.84548,-61.9433 -116.834832,61.9433 z" />
+                    <path fill="#747a8a"
+                        d="m 189.05675,19.039765 a 92.945675,92.945675 0 0 0 -36.42859,7.436098 l 3.56458,8.342265 a 83.874239,83.874239 0 0 1 32.86401,-6.70694 83.874239,83.874239 0 0 1 83.87412,83.874112 83.874239,83.874239 0 0 1 -50.82443,77.08815 l 3.56458,8.34171 A 92.945675,92.945675 0 0 0 282.00228,111.9853 92.945675,92.945675 0 0 0 189.05675,19.039765 Z" />
+                    <path fill="#747a8a"
+                        d="m 189.05675,38.620894 c -10.2008,-4.4e-5 -19.91527,2.081509 -28.74187,5.843538 l 4.00955,9.384304 c 7.59568,-3.235429 15.95506,-5.025591 24.73232,-5.025605 34.88352,4.8e-5 63.16211,28.27865 63.16217,63.162169 -4e-5,26.0346 -15.75134,48.39034 -38.24418,58.05699 l 4.00955,9.38376 c 26.13399,-11.22457 44.43683,-37.19512 44.43687,-67.44075 -6e-5,-40.518073 -32.84633,-73.364343 -73.36441,-73.364406 z" />
+                    <path fill="#747a8a"
+                        d="m 189.05675,59.889854 c -7.2331,-3.1e-5 -14.12179,1.474263 -20.38228,4.138384 l 3.90995,9.150454 c 5.06019,-2.150617 10.62737,-3.34047 16.47233,-3.340479 23.27713,3.2e-5 42.14705,18.869971 42.14709,42.147087 -3e-5,17.36047 -10.49654,32.26946 -25.48908,38.72704 l 3.90994,9.15045 c 18.54313,-7.97675 31.52746,-26.41075 31.5275,-47.87749 -5e-5,-28.771512 -23.32393,-52.095401 -52.09545,-52.095446 z" />
+                </g>
+                <path fill="#020817"
+                    d="M 92.334778,10.306333 78.365903,42.16517 H 72.016415 L 58.649071,10.306333 h 7.017855 l 9.869556,24.395403 9.847277,-24.395403 z M 101.59744,42.16517 H 95.537579 L 109.06088,10.306333 h 6.34948 l 13.81293,31.858837 h -6.34949 l -3.63146,-8.688774 h -10.58249 l 2.02739,-5.124148 h 6.41632 l -5.01275,-11.963773 z m 57.22915,-31.858837 v 5.124149 l -16.95425,21.610539 h 16.95425 V 42.16517 H 135.21095 V 37.041021 L 152.9004,15.430482 h -17.24387 v -5.124149 z m 10.7108,31.858837 h -6.05986 l 13.52329,-31.858837 h 6.34949 l 13.81292,31.858837 h -6.34948 l -3.63147,-8.688774 H 176.5998 l 2.02738,-5.124148 h 6.41633 l -5.01275,-11.963773 z m 34.17048,0 V 10.306333 h 14.2585 q 9.75816,0 9.75816,8.9784 0,9.735882 -13.34506,11.785541 l -0.8466,-5.257822 q 8.02041,-1.448129 8.02041,-6.349488 0,-3.965646 -3.96565,-3.965646 h -7.97585 V 42.16517 Z" />
+            </svg>
+        </div>
+
+        <div class="badge">
+            <span class="badge-dot"></span>
+            EM DESENVOLVIMENTO
+        </div>
+
+        <div style="display:flex;flex-direction:column;align-items:center;gap:1rem">
+            <h1>Algo grande está<br />sendo <span>construído</span>.</h1>
+            <p>Plataforma pensada para simplificar e facilitar o atendimento humanizado do seu negócio.</p>
+        </div>
+    </main>
+
+    <footer>© <span id="current-year"></span> VAZAP. Todos os direitos reservados.</footer>
+
+    <script>
+        const currentYearElement = document.getElementById('current-year')
+        if (currentYearElement) currentYearElement.innerText = new Date().getFullYear()
+    </script>
 </body>
+
 </html>
